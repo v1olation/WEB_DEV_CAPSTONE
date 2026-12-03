@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TiffinGo, a food delivery web interface built with HTML5 and CSS3.">
+<title>TiffinGo | Food Delivery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo">🛵 Tiffin<span>Go</span></a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#menu">Categories</a></li>
+        <li><a href="#restaurants">Restaurants</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a href="#reviews">Testimonials</a></li>
+        <li><a href="#app">App</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <div class="actions"><a href="#order" class="btn btn-outline">Login</a><a href="#order" class="btn">Sign Up</a></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1 id="hero-title">Delicious food, <span>delivered to you</span></h1>
+        <p>Order from your favourite local kitchens and get it fresh, hot and fast.</p>
+        <a href="#menu" class="btn btn-large">Order Now</a>
+      </div>
+      <img src="images/hero.jpg" alt="Fresh bread, vegetables, cheese and fruit on a kitchen table" width="600" height="460">
+    </div>
+  </section>
+
+  <section class="container" aria-label="Find food">
+    <form class="search-bar" action="#menu">
+      <div><label for="location">Location</label>
+        <input type="text" id="location" placeholder="Enter your area" required></div>
+      <div><label for="cuisine">Cuisine</label>
+        <select id="cuisine"><option>All cuisines</option><option>Indian</option><option>Italian</option><option>Chinese</option></select></div>
+      <button type="submit" class="btn">Search</button>
+    </form>
+  </section>
+
+  <section id="menu" class="container section" aria-labelledby="menu-title">
+    <h2 id="menu-title">Browse by Category</h2>
+    <div class="filters" role="group" aria-label="Filter dishes by category">
+<input type="radio" name="cat" id="f-all" class="sr-only" checked>
+<label for="f-all" class="chip">All</label>
+<input type="radio" name="cat" id="f-pizza" class="sr-only">
+<label for="f-pizza" class="chip"><span aria-hidden="true">🍕</span> Pizza</label>
+<input type="radio" name="cat" id="f-burger" class="sr-only">
+<label for="f-burger" class="chip"><span aria-hidden="true">🍔</span> Burgers</label>
+<input type="radio" name="cat" id="f-indian" class="sr-only">
+<label for="f-indian" class="chip"><span aria-hidden="true">🍛</span> Indian</label>
+<input type="radio" name="cat" id="f-chinese" class="sr-only">
+<label for="f-chinese" class="chip"><span aria-hidden="true">🍜</span> Chinese</label>
+<input type="radio" name="cat" id="f-dessert" class="sr-only">
+<label for="f-dessert" class="chip"><span aria-hidden="true">🧁</span> Desserts</label>
+    </div>
+    <div class="grid grid-3">
+<article class="card dish" data-cat="pizza">
+  <img src="images/pizza.jpg" alt="Sliced cheese pizza on a wooden board" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Margherita Pizza</h3><p>Tomato, mozzarella and basil.</p>
+    <div class="card-foot"><strong>₹249</strong><a class="btn btn-small" href="#order" aria-label="Order Margherita Pizza">Add +</a></div>
+  </div>
+</article>
+<article class="card dish" data-cat="burger">
+  <img src="images/burger.jpg" alt="Double patty burger with cheese and lettuce" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Classic Double Burger</h3><p>Two patties, cheese and fresh salad.</p>
+    <div class="card-foot"><strong>₹149</strong><a class="btn btn-small" href="#order" aria-label="Order Classic Double Burger">Add +</a></div>
+  </div>
+</article>
+<article class="card dish" data-cat="indian">
+  <img src="images/biryani.jpg" alt="Plate of saffron biryani" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Hyderabadi Biryani</h3><p>Slow-cooked rice with whole spices.</p>
+    <div class="card-foot"><strong>₹279</strong><a class="btn btn-small" href="#order" aria-label="Order Hyderabadi Biryani">Add +</a></div>
+  </div>
+</article>
+<article class="card dish" data-cat="chinese">
+  <img src="images/noodles.jpg" alt="Bowl of noodles with vegetables and egg" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Hakka Noodles</h3><p>Wok-tossed with vegetables and egg.</p>
+    <div class="card-foot"><strong>₹179</strong><a class="btn btn-small" href="#order" aria-label="Order Hakka Noodles">Add +</a></div>
+  </div>
+</article>
+<article class="card dish" data-cat="indian">
+  <img src="images/dosa.jpg" alt="Masala dosa with potato filling and chutney" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Masala Dosa</h3><p>Potato masala filling with chutney.</p>
+    <div class="card-foot"><strong>₹129</strong><a class="btn btn-small" href="#order" aria-label="Order Masala Dosa">Add +</a></div>
+  </div>
+</article>
+<article class="card dish" data-cat="dessert">
+  <img src="images/dessert.jpg" alt="Six stuffed gulab jamuns" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Gulab Jamun</h3><p>Warm, soft and soaked in syrup.</p>
+    <div class="card-foot"><strong>₹99</strong><a class="btn btn-small" href="#order" aria-label="Order Gulab Jamun">Add +</a></div>
+  </div>
+</article>
+    </div>
+  </section>
+
+  <section id="restaurants" class="container section" aria-labelledby="rest-title">
+    <h2 id="rest-title">Featured Restaurants</h2>
+    <div class="grid grid-4">
+<article class="card">
+  <img src="images/pizza.jpg" alt="Signature dish from The Slice House" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>The Slice House</h3><p>Pizza, Italian</p>
+    <div class="card-foot"><span class="rating">★ 4.7</span><span>30 min</span></div>
+  </div>
+</article>
+<article class="card">
+  <img src="images/burger.jpg" alt="Signature dish from Bun Station" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Bun Station</h3><p>Burgers, Fast Food</p>
+    <div class="card-foot"><span class="rating">★ 4.5</span><span>25 min</span></div>
+  </div>
+</article>
+<article class="card">
+  <img src="images/biryani.jpg" alt="Signature dish from Spice Courtyard" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Spice Courtyard</h3><p>Indian, Biryani</p>
+    <div class="card-foot"><span class="rating">★ 4.8</span><span>35 min</span></div>
+  </div>
+</article>
+<article class="card">
+  <img src="images/noodles.jpg" alt="Signature dish from Wok Lane" width="400" height="260" loading="lazy">
+  <div class="card-body"><h3>Wok Lane</h3><p>Chinese, Asian</p>
+    <div class="card-foot"><span class="rating">★ 4.4</span><span>30 min</span></div>
+  </div>
+</article>
+    </div>
+  </section>
+
+  <section id="offers" class="band section" aria-labelledby="offer-title">
+    <div class="container">
+      <h2 id="offer-title">Promo Offers</h2>
+      <ul class="grid grid-3 offers">
+        <li><span aria-hidden="true">🎉</span> 30% off on your first order</li>
+        <li><span aria-hidden="true">🚚</span> Free delivery above ₹399</li>
+        <li><span aria-hidden="true">🍔</span> Buy 1 get 1 burger every Friday</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="reviews" class="container section" aria-labelledby="review-title">
+    <h2 id="review-title">What Our Customers Say</h2>
+    <p class="note">Sample reviews for this demo project.</p>
+    <div class="grid grid-3">
+<article class="card review">
+  <img src="images/avatar1.svg" alt="Avatar of Aisha K." width="64" height="64">
+  <p class="rating" aria-label="5 out of 5 stars">★★★★★</p>
+  <blockquote>My biryani arrived hot and well packed.</blockquote><h3>Aisha K.</h3>
+</article>
+<article class="card review">
+  <img src="images/avatar2.svg" alt="Avatar of Rohan S." width="64" height="64">
+  <p class="rating" aria-label="4 out of 5 stars">★★★★☆</p>
+  <blockquote>Easy to browse, and the offers are handy.</blockquote><h3>Rohan S.</h3>
+</article>
+<article class="card review">
+  <img src="images/avatar3.svg" alt="Avatar of Meera P." width="64" height="64">
+  <p class="rating" aria-label="5 out of 5 stars">★★★★★</p>
+  <blockquote>Late-night dessert orders are my favourite.</blockquote><h3>Meera P.</h3>
+</article>
+    </div>
+  </section>
+
+  <section id="app" class="band section" aria-labelledby="app-title">
+    <div class="container app-inner">
+      <div>
+        <h2 id="app-title">Get the TiffinGo App</h2>
+        <p>Track orders and reorder favourites from your phone. (Demo concept)</p>
+      </div>
+      <aside aria-label="Delivery information">
+        <h3>Delivery info</h3>
+        <ul><li>Hours: 9 AM to 11 PM</li><li>Average time: 30 minutes</li><li>Free delivery above ₹399</li></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq" class="container section narrow" aria-labelledby="faq-title">
+    <h2 id="faq-title">FAQ</h2>
+    <details><summary>How long does delivery take?</summary><p>Usually 25 to 40 minutes, depending on distance.</p></details>
+    <details><summary>Which payment methods are accepted?</summary><p>UPI, cards and cash on delivery.</p></details>
+    <details><summary>Can I cancel an order?</summary><p>Yes, until the restaurant starts preparing it.</p></details>
+  </section>
+
+  <section id="order" class="container section narrow" aria-labelledby="order-title">
+    <h2 id="order-title">Place an Enquiry</h2>
+    <form class="order-form" action="#order">
+      <div><label for="name">Full name</label><input type="text" id="name" placeholder="Your name" required></div>
+      <div><label for="phone">Phone</label><input type="tel" id="phone" placeholder="10-digit number" pattern="[0-9]{10}" required></div>
+      <div class="full"><label for="email">Email</label><input type="email" id="email" placeholder="you@example.com" required></div>
+      <div class="full"><label for="msg">Your order</label><textarea id="msg" rows="4" placeholder="What would you like to eat?" required></textarea></div>
+      <button type="submit" class="btn btn-large full">Send Enquiry</button>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container grid grid-3">
+    <div><p class="logo">🛵 Tiffin<span>Go</span></p><p>Good food, right at your door.</p></div>
+    <address><h2>Contact</h2>
+      <a href="mailto:hello@tiffingo.example">hello@tiffingo.example</a><br>Haryana, India</address>
+    <div><h2>Follow us</h2>
+      <ul class="social">
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r="1"/></svg></a></li>
+        <li><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V7h3z"/></svg></a></li>
+        <li><a href="#" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="copy">© 2026 TiffinGo. Student project by Priyanshu Yadav.</p>
+</footer>
+</body>
+</html>
